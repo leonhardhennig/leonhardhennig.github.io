@@ -27,6 +27,7 @@ Personal academic website of Leonhard Hennig, built with [Hugo](https://gohugo.i
 | Supervision | `content/supervision/index.md` |
 | CV (experience, education, languages, service, talks) | `content/cv/index.md` |
 | Contact | `content/contact/index.md` |
+| E-mail address (rendered obfuscated; use `{{< obf-email >}}` in content instead of a mailto link) | `obfuscatedEmail` in `config/_default/languages.en.toml`, `layouts/partials/obf-email.html`, `assets/js/obf-email.js` |
 | Menu | `config/_default/menus.en.toml` |
 | Theme settings (colour scheme, header, homepage, article and list options) | `config/_default/params.toml` |
 | Publication templates and styling | `layouts/publications/`, `layouts/partials/publication/`, `assets/css/custom.css` |

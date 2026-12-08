@@ -1,0 +1,2 @@
+{{- /* Usage: {{< obf-email >}} (shows the address) or {{< obf-email text="Write me" >}} */ -}}
+{{- partial "obf-email.html" (dict "text" (.Get "text") "keepText" (ne (.Get "text") nil)) -}}

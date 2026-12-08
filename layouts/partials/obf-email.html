@@ -1,0 +1,15 @@
+{{- /* Obfuscated e-mail link. The address (site.Params.obfuscatedEmail) is emitted only as two
+       reversed fragments; assets/js/obf-email.js reassembles it in the browser.
+       Params (dict): text = fallback/visible text (default: the address, filled in by JS),
+                      keepText = true to keep `text` instead of showing the address,
+                      class, label (aria-label/title), inner = raw HTML to use as link content. */ -}}
+{{- $addr := site.Params.obfuscatedEmail -}}
+{{- $parts := split $addr "@" -}}
+{{- $u := delimit (collections.Reverse (split (index $parts 0) "")) "" -}}
+{{- $d := delimit (collections.Reverse (split (index $parts 1) "")) "" -}}
+<a href="#" class="obf-email {{ .class }}" data-u="{{ $u }}" data-d="{{ $d }}"
+  {{- if .keepText }} data-keep-text{{ end }}
+  {{- with .label }} aria-label="{{ . }}" title="{{ . }}"{{ end }} rel="nofollow">
+  {{- with .inner }}{{ . | safeHTML }}{{ else }}{{ .text | default "e-mail address (requires JavaScript)" }}{{ end -}}
+</a>
+{{- /**/ -}}

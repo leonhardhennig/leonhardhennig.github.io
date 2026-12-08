@@ -12,7 +12,7 @@ Salzufer 15/16
 
 ## Connect
 
-- {{< icon "envelope" >}} E-mail: [leonhard.hennig@dfki.de](mailto:leonhard.hennig@dfki.de)
+- {{< icon "envelope" >}} E-mail: {{< obf-email >}}
 - {{< icon "google-scholar" >}} [Google Scholar](https://scholar.google.de/citations?user=V9G-FOoAAAAJ)
 - {{< icon "semantic-scholar" >}} [Semantic Scholar](https://www.semanticscholar.org/author/36943315)
 - {{< icon "github" >}} [GitHub](https://github.com/leonhardhennig)

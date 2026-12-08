@@ -1,0 +1,25 @@
+{{/* Override of the theme's author-links.html: the `email` entry is rendered via partials/obf-email.html. */}}
+{{ with .Site.Params.Author.links }}
+  <div class="flex flex-wrap text-neutral-400 dark:text-neutral-500 space-x-2">
+    {{ range $links := . }}
+      {{ range $name, $url := $links }}
+        {{ if eq $name "email" }}
+          {{ partial "obf-email.html" (dict
+            "class" "hover:text-primary-700 dark:hover:text-primary-400"
+            "label" "E-mail"
+            "inner" (printf "<span class=\"inline-block align-text-bottom\">%s</span>" (partial "icon.html" "email"))) }}
+        {{ else }}
+          <a
+            class="hover:text-primary-700 dark:hover:text-primary-400"
+            href="{{ $url | safeURL }}"
+            target="_blank"
+            aria-label="{{ $name | title }}"
+            title="{{ $name | title }}"
+            rel="me noopener noreferrer"
+            ><span class="inline-block align-text-bottom">{{ partial "icon.html" $name }}</span></a
+          >
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}

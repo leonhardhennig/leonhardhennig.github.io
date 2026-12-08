@@ -10,17 +10,20 @@ title = "Leonhard Hennig"
   rtl = false
   dateFormat = "2 January 2006"
   description = "Leonhard Hennig, Senior Researcher at the German Research Center for Artificial Intelligence (DFKI), Berlin: information extraction, low-resource NLP, and evaluation of language models."
+  # E-mail address for the obfuscated links (partials/obf-email.html); it is never written
+  # to the generated HTML, RSS or search index in plain text.
+  obfuscatedEmail = "leonhard.hennig@dfki.de"
   copyright = "© Leonhard Hennig. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)."
 
 [params.author]
   name = "Leonhard Hennig"
-  email = "leonhard.hennig@dfki.de"
   image = "media/authors/me.png"
   imageQuality = 96
   headline = "Senior Researcher · Head of the Information Extraction Group · [DFKI](https://www.dfki.de/en/web/research/research-departments/speech-and-language-technology) Berlin"
   bio = "Senior researcher at the German Research Center for Artificial Intelligence (DFKI) in Berlin, working on information extraction, low-resource NLP, and the evaluation of language models."
+  # The email entry is rendered from obfuscatedEmail above.
   links = [
-    { email = "mailto:leonhard.hennig@dfki.de" },
+    { email = "obfuscated" },
     { google-scholar = "https://scholar.google.de/citations?user=V9G-FOoAAAAJ" },
     { semantic-scholar = "https://www.semanticscholar.org/author/36943315" },
     { github = "https://github.com/leonhardhennig" },
