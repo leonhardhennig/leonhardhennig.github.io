@@ -5,9 +5,11 @@ date: '2025-01-01'
 featured: true
 tags:
   - Current project
-links: []
+links:
+  - type: site
+    url: https://genki4media.de/
 ---
 
-**Period:** 2025–2028 · **Funding:** BMFTR · **My role:** Principal investigator; DFKI lead
+**Period:** 2025–2028 · **Funding:** BMFTR · **My role:** Principal investigator; DFKI lead · [Project website](https://genki4media.de/)
 
 In GenKI4Media we evaluate and build generative AI assistants inside real editorial workflows: an AI-assisted shortening tool now used by editors at dpa, DELTA, a training-free method for exact length control with diffusion language models (EMNLP 2026), and methods for checking news articles against the German Press Code.

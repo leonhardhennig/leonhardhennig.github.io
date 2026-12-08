@@ -10,6 +10,6 @@ links:
     url: https://trails-dfki.github.io/
 ---
 
-**Period:** 2024–2027 · **Funding:** BMFTR · **My role:** Co-lead author of the proposal (with Simon Ostermann); project lead for the Speech and Language Technology Lab
+**Period:** 2024–2027 · **Funding:** BMFTR · **My role:** Co-lead author of the proposal (with Simon Ostermann); project lead for the Speech and Language Technology Lab · [Project website](https://trails-dfki.github.io/)
 
-TRAILS addresses the inclusion of underrepresented languages and cultures, robustness and fairness with respect to long-tail phenomena, and robust and efficient NLP models. See the [project website](https://trails-dfki.github.io/).
+TRAILS addresses the inclusion of underrepresented languages and cultures, robustness and fairness with respect to long-tail phenomena, and robust and efficient NLP models.

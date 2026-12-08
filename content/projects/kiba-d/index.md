@@ -7,11 +7,17 @@ tags:
   - System
   - Current project
 links:
+  - type: site
+    url: https://www.feda.bio/de/forschung/kiba-d/
+    label: Project website (FEdA)
+  - type: site
+    url: https://www.dfki.de/en/web/research/projects-and-publications/project/kiba-d
+    label: DFKI project page
   - type: code
     url: https://github.com/DFKI-NLP/kibad-crawler
 ---
 
-**Period:** 2025–2027 · **Funding:** BMFTR (Forschungsinitiative zum Erhalt der Artenvielfalt, FEdA) · **Partner:** German Centre for Integrative Biodiversity Research ([iDiv](https://www.idiv.de)) · **My role:** Principal investigator and consortium lead; system design and development lead
+**Period:** 2025–2027 · **Funding:** BMFTR (Forschungsinitiative zum Erhalt der Artenvielfalt, FEdA) · **Partner:** German Centre for Integrative Biodiversity Research ([iDiv](https://www.idiv.de)) · **My role:** Principal investigator and consortium lead; system design and development lead · [Project website (FEdA)](https://www.feda.bio/de/forschung/kiba-d/) · [DFKI project page](https://www.dfki.de/en/web/research/projects-and-publications/project/kiba-d)
 
 The goal of KIBA-D (*Kontinuierliche KI-basierte Biodiversitäts-Assessments für Deutschland*) is to make Germany's national biodiversity assessment, the *Faktencheck Artenvielfalt*, continuously updatable, an effort that originally took 145 authors three and a half years.
 
