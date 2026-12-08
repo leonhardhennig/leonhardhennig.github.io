@@ -1,0 +1,23 @@
+/* Site-specific styles (loaded automatically by Blowfish). */
+
+/* Publication citations */
+.pub { margin: 0 0 1.25rem 0; line-height: 1.45; }
+.pub-authors { color: rgb(var(--color-neutral-600)); font-size: .95rem; }
+.dark .pub-authors { color: rgb(var(--color-neutral-400)); }
+.pub-me { font-weight: 700; color: rgb(var(--color-neutral-800)); }
+.dark .pub-me { color: rgb(var(--color-neutral-200)); }
+.pub-title { display: block; font-weight: 600; font-size: 1.05rem; color: rgb(var(--color-neutral-900)); text-decoration: none; }
+.dark .pub-title { color: rgb(var(--color-neutral-100)); }
+.pub-title:hover { color: rgb(var(--color-primary-600)); text-decoration: underline; }
+.dark .pub-title:hover { color: rgb(var(--color-primary-400)); }
+.pub-venue { font-style: italic; color: rgb(var(--color-neutral-600)); font-size: .95rem; }
+.dark .pub-venue { color: rgb(var(--color-neutral-400)); }
+.pub-links { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .35rem; }
+.pub-btn {
+  display: inline-block; padding: .05rem .5rem; font-size: .75rem; font-weight: 600;
+  border: 1px solid rgb(var(--color-primary-400)); border-radius: .375rem;
+  color: rgb(var(--color-primary-700)) !important; text-decoration: none !important;
+}
+.pub-btn:hover { background: rgb(var(--color-primary-100)); }
+.dark .pub-btn { color: rgb(var(--color-primary-300)) !important; border-color: rgb(var(--color-primary-600)); }
+.dark .pub-btn:hover { background: rgb(var(--color-primary-900)); }

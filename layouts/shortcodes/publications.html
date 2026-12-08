@@ -1,0 +1,8 @@
+{{/* List publications as citations.
+     Usage: {{< publications featured=true >}}  or  {{< publications count=10 >}} */}}
+{{ $pages := (site.GetPage "/publications").Pages.ByDate.Reverse }}
+{{ if eq (.Get "featured") true }}{{ $pages = where $pages "Params.featured" true }}{{ end }}
+{{ with .Get "count" }}{{ $pages = first . $pages }}{{ end }}
+<div class="not-prose">
+  {{ range $pages }}{{ partial "publication/citation.html" . }}{{ end }}
+</div>

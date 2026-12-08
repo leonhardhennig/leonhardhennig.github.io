@@ -1,0 +1,44 @@
+# Hugo configuration — theme docs: https://blowfish.page/docs/configuration/
+baseURL = "https://leonhardhennig.github.io/"
+defaultContentLanguage = "en"
+
+enableRobotsTXT = true
+enableEmoji = true
+summaryLength = 0
+buildDrafts = false
+buildFuture = false
+timeout = "600s"
+
+[pagination]
+  pagerSize = 100
+
+[imaging]
+  anchor = "Center"
+  resampleFilter = "lanczos"
+  [imaging.jpeg]
+    quality = 90
+  [imaging.webp]
+    quality = 90
+
+# Publications keep a plain `authors` list in front matter, so the
+# `authors` taxonomy of Blowfish's multi-author feature is not used.
+[taxonomies]
+  tag = "tags"
+
+[sitemap]
+  changefreq = "monthly"
+  filename = "sitemap.xml"
+  priority = 0.5
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[related]
+  threshold = 0
+  toLower = false
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "date"
+    weight = 10

@@ -1,0 +1,14 @@
+{{/* Link buttons for a publication: front matter `links` (type: pdf|preprint|source|code|site, url, label), `doc`, and an optional cite.bib page resource. */}}
+{{- $labels := dict "pdf" "PDF" "preprint" "Preprint" "source" "Source" "code" "Code" "site" "Website" "dataset" "Data" "slides" "Slides" "poster" "Poster" "video" "Video" -}}
+{{- $out := slice -}}
+{{- range .Params.links -}}
+  {{- $label := .label | default (index $labels .type) | default (.type | humanize) -}}
+  {{- $out = $out | append (printf "<a class=\"pub-btn\" href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>" .url $label) -}}
+{{- end -}}
+{{- with .Params.doi -}}
+  {{- $out = $out | append (printf "<a class=\"pub-btn\" href=\"https://doi.org/%s\" target=\"_blank\" rel=\"noopener\">DOI</a>" .) -}}
+{{- end -}}
+{{- with .Resources.GetMatch "cite.bib" -}}
+  {{- $out = $out | append (printf "<a class=\"pub-btn\" href=\"%s\" download>Cite</a>" .RelPermalink) -}}
+{{- end -}}
+{{- with $out }}<div class="pub-links">{{ delimit . "" | safeHTML }}</div>{{ end -}}

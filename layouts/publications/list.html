@@ -1,0 +1,17 @@
+{{ define "main" }}
+  {{ .Scratch.Set "scope" "list" }}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <section class="prose dark:prose-invert max-w-prose mt-4 mb-6">
+    {{ .Content }}
+  </section>
+  <section class="max-w-prose">
+    {{ range .Pages.GroupByDate "2006" }}
+      <h2 class="mt-10 mb-2 text-2xl font-bold text-neutral-700 dark:text-neutral-300">{{ .Key }}</h2>
+      {{ range .Pages }}
+        {{ partial "publication/citation.html" . }}
+      {{ end }}
+    {{ end }}
+  </section>
+{{ end }}

@@ -1,0 +1,17 @@
+{{/* One publication as a citation line.
+     Context: a publication page. "me" in `authors` is rendered as the site author, highlighted. */}}
+{{- $me := site.Params.Author.name -}}
+{{- $names := slice -}}
+{{- range .Params.authors -}}
+  {{- if eq . "me" -}}
+    {{- $names = $names | append (printf "<span class=\"pub-me\">%s</span>" $me) -}}
+  {{- else -}}
+    {{- $names = $names | append (htmlEscape .) -}}
+  {{- end -}}
+{{- end -}}
+<div class="pub">
+  <div class="pub-authors">{{ delimit $names ", " " and " | safeHTML }} ({{ .Date.Format "2006" }}).</div>
+  <a class="pub-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+  {{- with .Params.publication }}<div class="pub-venue">{{ . | markdownify }}</div>{{ end }}
+  {{ partial "publication/links.html" . }}
+</div>
