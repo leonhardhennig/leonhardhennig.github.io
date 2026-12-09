@@ -14,7 +14,7 @@ links:
     label: DFKI project page
 ---
 
-**Period:** 2025–2028 · **Funding:** BMFTR · **Partners:** Condat, 3pc, Art+Com, Fraunhofer FOKUS, dpa, Deutsche Welle · **My role:** Principal investigator; DFKI lead · [Project website](https://genki4media.de/) · [DFKI project page](https://www.dfki.de/en/web/research/projects-and-publications/project/genki4media)
+**Period:** 2025–2028 · **Funding:** BMFTR (01MK25004E) · **Partners:** Condat, 3pc, Art+Com, Fraunhofer FOKUS, dpa, Deutsche Welle · **My role:** Principal investigator; DFKI lead · [Project website](https://genki4media.de/) · [DFKI project page](https://www.dfki.de/en/web/research/projects-and-publications/project/genki4media)
 
 Newsrooms could hand much of their routine work to generative AI: shortening articles, researching background, or checking a text against editorial rules. In practice, general-purpose language models make more mistakes in specialised domains, rarely show how they arrived at an answer, and are hard to fit into existing editorial workflows, all of which undermines trust. In GenKI4Media we build AI assistants for media, cultural and creative organisations together with the news agency dpa, Deutsche Welle and several SMEs. DFKI's part is to make AI-generated content more transparent, verifiable and trustworthy, preferably with European open-weight models that partners can run themselves.
 
