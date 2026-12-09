@@ -10,7 +10,7 @@ showTableOfContents: true
 Leads the Information Extraction group (5 full-time researchers and PhD students, plus about 10 student assistants and interns). Coordinates, manages and acquires national research and industry R&D projects.
 {{< /timelineItem >}}
 {{< timelineItem icon="code" header="Researcher" subheader="German Research Center for Artificial Intelligence (DFKI), Speech and Language Technology Lab, Berlin" badge="Aug 2014 – Apr 2015" md=true >}}
-
+Worked in the [Smart Data Web](/projects/smart-data-web/) and [BBDC](/projects/bbdc/) projects on building a streaming text analytics pipeline ([SPREE](/projects/spree/)).
 {{< /timelineItem >}}
 {{< timelineItem icon="code" header="Lead Data Scientist" subheader="Searchmetrics GmbH, Berlin" badge="May 2012 – Jul 2014" md=true >}}
 Analysis of web-scale datasets; applied machine learning for new product features (constrained optimisation, query analysis, sentiment analysis, Bayesian bandits, label propagation).
@@ -22,7 +22,7 @@ Joint management of a team of postdocs, PhD students and researchers; co-author 
 Project and development lead of SPIGA (multilingual news aggregator) and PIA (personalised information assistant); personalised newspaper application for Deutsche Telekom AG.
 {{< /timelineItem >}}
 {{< timelineItem icon="code" header="Software Developer" subheader="DIS Informationssysteme GmbH, Osnabrück" badge="Dec 2003 – Mar 2006" md=true >}}
-
+Design and implementation of a fleet and order management platform for the forestry industry; development of an e-learning platform.
 {{< /timelineItem >}}
 {{< /timeline >}}
 
