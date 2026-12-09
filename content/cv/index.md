@@ -7,7 +7,7 @@ showTableOfContents: true
 
 {{< timeline >}}
 {{< timelineItem icon="code" header="Senior Researcher, Head of the Information Extraction Group" subheader="German Research Center for Artificial Intelligence (DFKI), Speech and Language Technology Lab, Berlin" badge="May 2015 – present" md=true >}}
-Leads the Information Extraction group (5 full-time researchers and PhD students, plus about 10 student assistants and interns). Coordinates, manages and acquires national research and industry R&D projects.
+Leads the Information Extraction group (5 full-time researchers and PhD students, plus about 10 student assistants and interns, since 2018). Coordinates, manages and acquires national research and industry R&D projects.
 {{< /timelineItem >}}
 {{< timelineItem icon="code" header="Researcher" subheader="German Research Center for Artificial Intelligence (DFKI), Speech and Language Technology Lab, Berlin" badge="Aug 2014 – Apr 2015" md=true >}}
 Worked in the [Smart Data Web](/projects/smart-data-web/) and [BBDC](/projects/bbdc/) projects on building a streaming text analytics pipeline ([SPREE](/projects/spree/)).
