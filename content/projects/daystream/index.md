@@ -1,6 +1,6 @@
 ---
 title: "Daystream – Data analytics and AI for safe and reliable mobility"
-summary: "Real-time detection of safety- and operations-critical mobility events from text and data streams, coordinated by DFKI (2017–2020)."
+summary: "Real-time detection of safety- and operations-critical mobility events by combining sensor data with text, coordinated by DFKI (2017–2020)."
 date: '2017-01-01'
 featured: false
 tags:
@@ -13,19 +13,20 @@ links:
 
 **Period:** 2017–2020 · **Funding:** BMVI (mFUND, 19F2031A) · **Partners:** DB Sicherheit, idalab, University of Kassel, Rhein-Main-Verkehrsverbund Servicegesellschaft · **My role:** Principal investigator; lead for the Speech and Language Technology Lab; technical consortium lead (project coordinated by DFKI) · [DFKI project page](https://www.dfki.de/en/web/research/projects-and-publications/project/daystream)
 
-Accidents, disruptions, construction sites or security incidents in public transport often show up first in text: in traffic reports, operator announcements, news and social media posts. Transport operators and security staff could react much faster if they learned about such events in real time and knew exactly where they happen. Daystream developed data-driven methods to detect, track and predict safety- and operations-critical mobility events from a continuous stream of structured and unstructured data, and to link the results into new, partly open data resources for the federal mobility data portal mCloud.
+Traffic jams, accidents, delays and disruptions in public transport leave traces in many places at once: in road sensors, timetable and delay forecasts, weather data, and in text such as traffic reports, operator announcements and social media posts. Daystream asked how these sources can be combined to detect, track and predict safety- and operations-critical mobility events in real time. The project explored this in three scenarios: steering football fans' journeys to and from matches (security), assessing the risk of wildlife collisions on roads in Hesse (safety), and keeping public transport running smoothly in the Rhine-Main region (service).
 
-Our lab was responsible for the language technology:
+As coordinator, DFKI built the data and text analytics backbone of the project:
 
-- **Real-time event extraction.** We extended our streaming text-mining pipeline [SPREE](/projects/spree/), built on Apache Flink, to recognise mobility events such as accidents, traffic jams, closures and rail replacement services in German text as it arrives.
-- **Fine-grained locations.** To be useful for operators, an event must be tied to a specific street, stop or route, not just a city, so we developed models for recognising such geo-entities and linking them to OpenStreetMap and Wikidata.
-- **Training and test data.** Since no suitable German data existed, we built and released annotated corpora of traffic reports and social media posts.
+- **Data integration.** We connected and continuously crawled road sensor data from Hessen Mobil, weather data, timetables and delay forecasts, open geodata and web text, and modelled mobility events and their causes in a shared event ontology.
+- **Real-time text analytics.** On Apache Flink, we built a pipeline that recognises streets, stops, lines and places in German text, links them to OpenStreetMap, Wikidata and public transport identifiers, and extracts events such as accidents, traffic jams and rail replacement services.
+- **Combining text and sensor events.** We investigated how events reported in text can be matched to anomalies detected in sensor and public transport data.
 
-What came out of it: Our German corpus of traffic and industry events annotates streets, stops and routes as well as 15 types of events such as accidents and traffic jams, and the follow-up dataset MobIE became the first German dataset that combines entity recognition, entity linking and relation extraction in one resource. Our neural model for predicting where a tweet was written, using both its text and metadata, achieved state-of-the-art accuracy on a public benchmark. The streaming pipeline processed incoming documents with about one second of latency, and the MobIE data was later reused to train models for interpreting emergency calls.
+What we learned: Dictionary-based recognition of streets, stops and lines was not accurate enough, and only models trained on our own corpus of about 3,000 annotated traffic reports made location recognition reliable. Pattern-based event extraction also fell short, so we developed TRE, an early relation extraction model built on a pre-trained transformer language model, which reached state-of-the-art results and matched the previous best result on the TACRED benchmark with only a fifth of the training data. Matching text reports to sensor events was limited less by the sensors than by the text side: locations in text are fuzzy compared to exact sensor positions, and most sensor-detected events, such as short traffic jams, are never reported in text at all. Anonymised mobile phone location data, planned as an additional source, proved too imprecise to be useful. We released our annotated corpus of 3,541 traffic reports on the federal mobility data portal mCloud, and it later became part of the MobIE dataset, which has since been reused to train models for interpreting emergency calls.
 
 **Publications**
 
-- [Streaming Text Analytics for Real-Time Event Recognition](/publications/thomas-2017-streaming/) (RANLP 2017)
-- [Twitter Geolocation Prediction Using Neural Networks](/publications/thomas-2017-twitter/) (GSCL 2017)
+- [Improving Relation Extraction by Pre-trained Language Representations](/publications/alt-2019-improving/) (AKBC 2019)
+- [Fine-tuning Pre-Trained Transformer Language Models to Distantly Supervised Relation Extraction](/publications/alt-2019-fine/) (ACL 2019)
 - [A German Corpus for Fine-Grained Named Entity Recognition and Relation Extraction of Traffic and Industry Events](/publications/schiersch-2018-german/) (LREC 2018)
+- [Twitter Geolocation Prediction Using Neural Networks](/publications/thomas-2017-twitter/) (GSCL 2017)
 - [MobIE: A German Dataset for Named Entity Recognition, Entity Linking and Relation Extraction in the Mobility Domain](/publications/hennig-2021-mobie/) (KONVENS 2021)
