@@ -2,6 +2,8 @@
 title: "Smart Data Web and Smart Data for Mobility"
 summary: "Linking public web and news text with company and mobility data: knowledge graphs for industry and real-time event detection for transport (2015–2018)."
 date: '2015-01-01'
+aliases:
+  - /projects/spree/
 featured: false
 tags:
   - Past project
@@ -18,7 +20,7 @@ links:
 
 Companies need to know quickly when something outside their walls affects them: a strike at a supplier, a flood near a factory, a competitor's new product, a closed rail line. Much of this information first appears as text, in news, press releases and social media, while the companies' own knowledge sits in internal databases. Smart Data Web set out to bridge the two with knowledge graphs that combine public web knowledge with company data, tested in supply chain monitoring and market research with Siemens and the media analytics partners. Its sister project Smart Data for Mobility (SD4M), led by DB Systel, built a data platform for mobility providers that combines timetables, traffic sensors, weather and police reports with what people and operators write online.
 
-Both projects relied on our real-time text analytics pipeline [SPREE](/projects/spree/). Our lab's work covered:
+Both projects relied on our real-time text analytics pipeline SPREE ([ACL 2016 demo](/publications/hennig-2016-real/)). Our lab's work covered:
 
 - **Text analytics for the knowledge graph (Smart Data Web).** We extended recognition and linking of companies, products and fine-grained locations, grew relation extraction to 30 relation types, more than 20 of them about companies and their products, and delivered the extracted facts to the German Knowledge Graph and the Siemens corporate knowledge graph. We also compiled a German company dataset covering many more small and medium-sized firms than DBpedia or Freebase.
 - **Mobility event detection (SD4M).** We adapted the pipeline to traffic and public transport, recognising street, stop and line names in German tweets, news and RSS feeds, normalising times and places, and linking text-based events to structured data such as timetables and OpenStreetMap. As technical coordinator we also helped integrate the platform's data sources, from 150 million tweets to weather and road sensor data.
