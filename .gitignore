@@ -12,3 +12,6 @@ Desktop.ini
 
 # Logs
 *.log
+
+# Local settings (see .env.example)
+.env
